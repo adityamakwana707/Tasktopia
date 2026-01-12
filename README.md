@@ -190,7 +190,7 @@ tasktopia/
 3. **Create `.env` file:**
    ```env
    PORT=5000
-   MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/tasktopia
+   MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/databsename
    JWT_SECRET=your-super-secret-jwt-key-change-this-in-production
    ```
 
