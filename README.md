@@ -20,8 +20,6 @@ A modern, full-stack task management web application designed specifically for s
 - [Frontend Components](#frontend-components)
 - [User Flows](#user-flows)
 - [Deployment](#deployment)
-- [Screenshots](#screenshots)
-- [Future Enhancements](#future-enhancements)
 
 ---
 
@@ -39,6 +37,7 @@ Tasktopia is a focused task-management web application that demonstrates end-to-
 
 Perfect for students who need a clean, efficient way to track assignments, deadlines, and study tasks across multiple subjects.
 
+[Live Demo](https://tasktopia-tau.vercel.app/)
 ---
 
 ## 🛠 Tech Stack
@@ -614,32 +613,6 @@ Select Sort (Due Date/Priority) → List Updates Dynamically
 
 ---
 
-## 📸 Screenshots
-
-> **Note:** Add screenshots of your deployed application here:
-> - Landing page
-> - Dashboard with tasks
-> - Task creation modal
-> - Task editing modal
-> - Mobile responsive views
-
----
-
-## 🔮 Future Enhancements
-
-- [ ] **Search Functionality** - Client-side search across task titles and descriptions
-- [ ] **Drag-and-Drop Reordering** - Visual task prioritization
-- [ ] **Email Notifications** - Alerts for overdue tasks
-- [ ] **Task Categories/Tags** - Advanced organization
-- [ ] **Calendar View** - Visual timeline of tasks
-- [ ] **Task Templates** - Quick task creation from templates
-- [ ] **Export/Import** - Backup tasks as JSON/CSV
-- [ ] **Dark Mode** - Theme toggle for better UX
-- [ ] **Task Statistics** - Completion rates, productivity insights
-- [ ] **Collaboration** - Share tasks with classmates
-
----
-
 ## 📝 Summary
 
 **Tasktopia** is a production-ready, full-stack task management application that demonstrates modern web development practices. It features secure JWT authentication, a clean React-based UI, and a robust Express.js backend with MongoDB persistence. The application is fully responsive, includes smart deadline tracking, and provides an intuitive user experience for students managing their academic workload.
@@ -663,8 +636,8 @@ This project is open source and available for educational purposes.
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
+- GitHub: [@yourusername](https://github.com/adityamakwana707)
+- Email: adityamak707@gmail.com
 
 ---
 
